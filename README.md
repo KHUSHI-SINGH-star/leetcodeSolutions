@@ -88,6 +88,7 @@
 | [0127-word-ladder](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0451-sort-characters-by-frequency) |
@@ -102,6 +103,7 @@
 | [0020-valid-parentheses](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0022-generate-parentheses) |
 | [0127-word-ladder](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0127-word-ladder) |
+| [0205-isomorphic-strings](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0205-isomorphic-strings) |
 | [0402-remove-k-digits](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0692-top-k-frequent-words) |
