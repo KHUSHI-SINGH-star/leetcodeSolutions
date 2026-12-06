@@ -435,6 +435,7 @@
 | ------- |
 | [0175-combine-two-tables](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0176-second-highest-salary) |
+| [0177-nth-highest-salary](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0177-nth-highest-salary) |
 | [0196-delete-duplicate-emails](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0197-rising-temperature) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0570-managers-with-at-least-5-direct-reports) |
