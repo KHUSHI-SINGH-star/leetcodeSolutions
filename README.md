@@ -76,6 +76,7 @@
 | [0002-add-two-numbers](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0009-palindrome-number) |
+| [0412-fizz-buzz](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0412-fizz-buzz) |
 | [0973-k-closest-points-to-origin](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0973-k-closest-points-to-origin) |
 ## Hash Table
 |  |
@@ -105,6 +106,7 @@
 | [0127-word-ladder](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0205-isomorphic-strings) |
 | [0402-remove-k-digits](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0402-remove-k-digits) |
+| [0412-fizz-buzz](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0692-top-k-frequent-words) |
 | [1021-remove-outermost-parentheses](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/1021-remove-outermost-parentheses) |
@@ -462,6 +464,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Graph Coloring
 |  |
