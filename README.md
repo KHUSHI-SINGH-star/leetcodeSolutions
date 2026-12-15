@@ -179,6 +179,7 @@
 | [0022-generate-parentheses](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0338-counting-bits](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0338-counting-bits) |
 | [0435-non-overlapping-intervals](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0435-non-overlapping-intervals) |
 | [0907-sum-of-subarray-minimums](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0907-sum-of-subarray-minimums) |
 ## Linked List
@@ -202,6 +203,7 @@
 | [0078-subsets](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0338-counting-bits) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Stack
