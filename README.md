@@ -305,6 +305,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0872-leaf-similar-trees](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0938-range-sum-of-bst) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -361,6 +362,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0872-leaf-similar-trees](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0938-range-sum-of-bst) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -391,6 +393,7 @@
 | [0684-redundant-connection](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0802-find-eventual-safe-states) |
+| [0872-leaf-similar-trees](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/0938-range-sum-of-bst) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/KHUSHI-SINGH-star/leetcodeSolutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
